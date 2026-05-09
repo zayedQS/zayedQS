@@ -1,5 +1,5 @@
 # 💫 About Me:
-👨‍💻 Software devolper working in c++ (for now )<br>👨‍🎓 A Computer-Science Studnet at the Applied Science University<br>📚 currently learning jave
+👨‍💻 Software devolper working in c/c++ (for now )<br>👨‍🎓 A Computer-Science Studnet at the Applied Science University<br>📚 currently learning jave
 
 
 ## 🌐 Socials:
