@@ -73,8 +73,12 @@ goal: Engineering scalable AI & data systems while solving hard algorithmic prob
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=zayedQS&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zayedQS&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <a href="https://github.com/zayedQS">
+    <img src="https://img.shields.io/github/followers/zayedQS?style=for-the-badge&logo=github&label=Followers&color=00F7FF&labelColor=0d1117" alt="GitHub Followers"/>
+  </a>
+  <a href="https://github.com/zayedQS?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-Explore-00F7FF?style=for-the-badge&logo=github&labelColor=0d1117" alt="Repositories"/>
+  </a>
 </p>
 
 ---
