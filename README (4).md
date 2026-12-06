@@ -14,10 +14,10 @@
     <a href="https://codeforces.com/profile/Zayed_hasan" target="_blank">
       <img src="https://img.shields.io/badge/Codeforces-Zayed__hasan-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
     </a>
-    <a href="https://www.linkedin.com/in/zayed-hasan/" target="_blank">
+    <a href="https://www.linkedin.com/in/zayed-hasan-8915b3379/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
-    <a href="mailto:YOUR_EMAIL@example.com">
+    <a href="mailto:zayedqs1@gmail.com">
       <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
     </a>
   </p>
@@ -44,7 +44,7 @@ goal: Engineering scalable AI & data systems while solving hard algorithmic prob
 - 🔭 **Currently working on:** System administration & virtualization (`Born2beroot`) at 42 Amman, and building **Codeforces-Lab**, a competitive programming analytics & practice roadmap web app.
 - 🧩 **Competitive Programming:** Competing on [Codeforces](https://codeforces.com/profile/Zayed_hasan) (`Zayed_hasan`) and practicing core algorithms on CSES.
 - 🌱 **Future Path:** Specializing in Data Science & AI Engineering.
-- 🔗 **Connect:** [LinkedIn](www.linkedin.com/in/zayed-hasan-8915b3379) | [Codeforces](https://codeforces.com/profile/Zayed_hasan)
+- 🔗 **Connect:** [LinkedIn](https://www.linkedin.com/in/zayed-hasan-8915b3379/) | [Codeforces](https://codeforces.com/profile/Zayed_hasan)
 
 ---
 
