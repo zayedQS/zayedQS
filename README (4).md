@@ -44,7 +44,7 @@ goal: Engineering scalable AI & data systems while solving hard algorithmic prob
 - 🔭 **Currently working on:** System administration & virtualization (`Born2beroot`) at 42 Amman, and building **Codeforces-Lab**, a competitive programming analytics & practice roadmap web app.
 - 🧩 **Competitive Programming:** Competing on [Codeforces](https://codeforces.com/profile/Zayed_hasan) (`Zayed_hasan`) and practicing core algorithms on CSES.
 - 🌱 **Future Path:** Specializing in Data Science & AI Engineering.
-- 🔗 **Connect:** [LinkedIn](https://www.linkedin.com/in/zayed-hasan/) | [Codeforces](https://codeforces.com/profile/Zayed_hasan)
+- 🔗 **Connect:** [LinkedIn](www.linkedin.com/in/zayed-hasan-8915b3379) | [Codeforces](https://codeforces.com/profile/Zayed_hasan)
 
 ---
 
