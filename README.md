@@ -12,7 +12,7 @@
   <!-- Social & Profile Badges -->
   <p align="center">
     <a href="https://codeforces.com/profile/ZayedHas0" target="_blank">
-      <img src="https://img.shields.io/badge/Codeforces-Zayed__hasan-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
+      <img src="https://img.shields.io/badge/Codeforces-ZayedHas0-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
     </a>
     <a href="https://www.linkedin.com/in/zayed-hasan-8915b3379/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -42,9 +42,9 @@ goal: Engineering scalable AI & data systems while solving hard algorithmic prob
 ```
 
 - 🔭 **Currently working on:** System administration & virtualization (`Born2beroot`) at 42 Amman, and building **Codeforces-Lab**, a competitive programming analytics & practice roadmap web app.
-- 🧩 **Competitive Programming:** Competing on [Codeforces](https://codeforces.com/profile/ZayedHas0) (`Zayedhas0`) and practicing core algorithms on CSES.
+- 🧩 **Competitive Programming:** Competing on [Codeforces](https://codeforces.com/profile/ZayedHas0) (`ZayedHas0`) and practicing core algorithms on CSES.
 - 🌱 **Future Path:** Specializing in Data Science & AI Engineering.
-- 🔗 **Connect:** [LinkedIn](https://www.linkedin.com/in/zayed-hasan-8915b3379/) | [Codeforces](https://codeforces.com/profile/Zayed_hasan)
+- 🔗 **Connect:** [LinkedIn](https://www.linkedin.com/in/zayed-hasan-8915b3379/) | [Codeforces](https://codeforces.com/profile/ZayedHas0)
 
 ---
 
@@ -57,6 +57,15 @@ goal: Engineering scalable AI & data systems while solving hard algorithmic prob
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
   <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <br/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
 </p>
 
 ---
@@ -64,8 +73,8 @@ goal: Engineering scalable AI & data systems while solving hard algorithmic prob
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=zayedQS&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zayedQS&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
 
 ---
