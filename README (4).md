@@ -11,7 +11,7 @@
 
   <!-- Social & Profile Badges -->
   <p align="center">
-    <a href="https://codeforces.com/profile/Zayed_hasan" target="_blank">
+    <a href="https://codeforces.com/profile/ZayedHas0" target="_blank">
       <img src="https://img.shields.io/badge/Codeforces-Zayed__hasan-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
     </a>
     <a href="https://www.linkedin.com/in/zayed-hasan-8915b3379/" target="_blank">
@@ -42,7 +42,7 @@ goal: Engineering scalable AI & data systems while solving hard algorithmic prob
 ```
 
 - 🔭 **Currently working on:** System administration & virtualization (`Born2beroot`) at 42 Amman, and building **Codeforces-Lab**, a competitive programming analytics & practice roadmap web app.
-- 🧩 **Competitive Programming:** Competing on [Codeforces](https://codeforces.com/profile/Zayed_hasan) (`Zayed_hasan`) and practicing core algorithms on CSES.
+- 🧩 **Competitive Programming:** Competing on [Codeforces](https://codeforces.com/profile/ZayedHas0) (`Zayedhas0`) and practicing core algorithms on CSES.
 - 🌱 **Future Path:** Specializing in Data Science & AI Engineering.
 - 🔗 **Connect:** [LinkedIn](https://www.linkedin.com/in/zayed-hasan-8915b3379/) | [Codeforces](https://codeforces.com/profile/Zayed_hasan)
 
